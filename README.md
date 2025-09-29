@@ -16,7 +16,7 @@ pip install pypresence
 1.  **Clone this repository into your Oh My Zsh custom plugins directory:**
 
     ```sh
-    git clone <repository_url> ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/discord-rpc
+    git clone https://github.com/Daniel-VergaraM/discord-rpc.zsh ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/discord-rpc
     ```
 
 2.  **Add `discord-rpc` to the `plugins` array in your `~/.zshrc` file:**
@@ -28,7 +28,7 @@ pip install pypresence
 3.  **Reload your shell:**
 
     ```sh
-    source ~/.zshrc
+    source ~/.zshrc # or omz reload (if using oh-my-zsh)
     ```
 
 ## Configuration
