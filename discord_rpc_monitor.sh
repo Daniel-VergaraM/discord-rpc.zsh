@@ -5,6 +5,8 @@
 # It checks every 30 seconds and restarts the process if it's not running
 
 SCRIPT_DIR="$(dirname "$(realpath "$0")")"
+# Convert backslashes to forward slashes for compatibility
+SCRIPT_DIR="${SCRIPT_DIR//\\/\//}"
 DISCORD_RPC_SCRIPT="$SCRIPT_DIR/discord_rpc.py"
 LOCK_FILE="$HOME/.discord-rpc-monitor.lock"
 PID_FILE="$HOME/.discord-rpc.pid"

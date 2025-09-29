@@ -4,6 +4,8 @@
 # Usage: discord_rpc_control.sh {start|stop|status|restart|logs}
 
 SCRIPT_DIR="$(dirname "$(realpath "$0")")"
+# Convert backslashes to forward slashes for compatibility
+SCRIPT_DIR="${SCRIPT_DIR//\\/\//}"
 MONITOR_SCRIPT="$SCRIPT_DIR/discord_rpc_monitor.sh"
 LOCK_FILE="$HOME/.discord-rpc-monitor.lock"
 PID_FILE="$HOME/.discord-rpc.pid"
